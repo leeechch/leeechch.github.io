@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heat Transfer Enhancement Laboratory</title>
+
+    <!-- 中英文首頁對應關係 -->
+    <link rel="alternate" hreflang="zh-TW" href="https://htel120.github.io/">
+    <link rel="alternate" hreflang="en" href="https://htel120.github.io/en/">
+
+    <!-- 與中文版共用 CSS -->
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body class="home-page"> <!-- 首頁專用 class，避免影響其他 HTML 頁面 -->
+
+    <!-- =========================================
+         首頁 Header
+    ========================================== -->
+    <header class="home-header">
+        <div class="home-header-inner">
+
+            <!-- 左側實驗室名稱 -->
+            <a href="index.html" class="home-brand">Heat Transfer Enhancement Laboratory</a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="news.html">News</a></li>
+                    <li><a href="partners.html">Partners</a></li>
+                    <li><a href="research.html">Research</a></li>
+
+                    <!-- 研究成果下拉選單 -->
+                    <li class="dropdown">
+                        <a href="#" onclick="return false;">Achievements</a>
+
+                        <ul class="dropdown-content">
+                            <li>
+                                <a href="https://www.me.ncu.edu.tw/en/portfolio-item/%E9%99%B3%E5%86%A0%E5%BB%B7/#av_section_3" target="_blank" rel="noopener noreferrer">
+                                    Publications
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="achievements/patents.html">Patents &amp; Others</a>
+                            </li>
+
+                            <li>
+                                <a href="achievements/tech.html">Technology Transfer</a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <!-- 切換至中文版首頁 -->
+                    <li>
+                        <a href="../index.html" class="language-switch" lang="zh-TW">中文</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- =========================================
+         首頁大型主視覺
+    ========================================== -->
+    <section class="home-hero">
+
+        <!-- 與中文版共用實驗室成員合照 -->
+        <img src="../images/LabTeam.jpg" alt="Heat Transfer Enhancement Laboratory team photo">
+
+        <!-- 淡淡深色遮罩 -->
+        <div class="home-hero-overlay"></div>
+
+        <!-- 首頁主視覺文字 -->
+        <div class="home-hero-content">
+            <h2>Heat Transfer Enhancement Laboratory</h2>
+            <p>Department of Mechanical Engineering</p>
+            <span>National Central University</span>
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         首頁主要內容
+    ========================================== -->
+    <main class="container">
+
+        <div class="card-grid">
+
+            <!-- 指導教授 -->
+            <div class="card">
+                <h3 class="card-title">
+                    <a href="https://www.me.ncu.edu.tw/en/portfolio-item/%E9%99%B3%E5%86%A0%E5%BB%B7/">
+                        Prof. Kuan-Ting Chen
+                    </a>
+                </h3>
+            </div>
+
+            <!-- 實驗室成員 -->
+            <div class="card">
+                <h3 class="card-title">
+                    <a href="members.html">Lab Members</a>
+                </h3>
+            </div>
+
+            <!-- 最新消息 -->
+            <div class="card">
+                <h3 class="card-title">
+                    <a href="news.html">News</a>
+                </h3>
+            </div>
+
+            <!-- 合作單位 -->
+            <div class="card">
+                <h3 class="card-title">
+                    <a href="partners.html">Partners</a>
+                </h3>
+            </div>
+
+            <!-- 相關網站 -->
+            <div class="card text-only-card">
+                <h3 class="card-title">Related Links</h3>
+
+                <div style="display: flex; gap: 15px; margin-top: 0; padding-bottom: 10px;">
+
+                    <a href="https://www.me.ncu.edu.tw/en/" target="_blank" rel="noopener noreferrer" class="btn-more" style="margin-top: 0; padding: 10px 20px;">
+                        Department of Mechanical Engineering
+                    </a>
+
+                    <a href="https://www.ncu.edu.tw/?Lang=en" target="_blank" rel="noopener noreferrer" class="btn-more" style="margin-top: 0; padding: 10px 20px;">
+                        National Central University
+                    </a>
+
+                    <a href="https://tmrc-ncu.me.ncu.edu.tw/index_en.html" target="_blank" rel="noopener noreferrer" class="btn-more" style="margin-top: 0; padding: 10px 15px; font-size: 0.9rem;">
+                        Thermal Management Research Center
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+
+    <!-- =========================================
+         頁尾
+    ========================================== -->
+    <footer>
+        <p>&copy; 2026 Heat Transfer Enhancement Laboratory. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- 與中文版共用 JavaScript -->
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

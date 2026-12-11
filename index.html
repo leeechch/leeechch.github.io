@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>熱傳增強實驗室</title>
+
+    <!-- 中英文首頁對應關係 -->
+    <link rel="alternate" hreflang="zh-TW" href="https://htel120.github.io/">
+    <link rel="alternate" hreflang="en" href="https://htel120.github.io/en/">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page"> <!-- 首頁專用 class，避免影響其他 HTML 頁面 -->
+
+    <header class="home-header"> <!-- 首頁 Header：頂端透明，往下滑後變白色 -->
+        <div class="home-header-inner">
+            <a href="index.html" class="home-brand">熱傳增強實驗室</a> <!-- 左側實驗室名稱 -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">首頁</a></li>
+                    <li><a href="news.html">最新消息</a></li>
+                    <li><a href="partners.html">合作單位</a></li>
+                    <li><a href="research.html">研究領域</a></li>
+                    <li class="dropdown">
+                        <a href="#" onclick="return false;">研究成果</a> <!-- 不跳轉，只顯示下拉選單 -->
+                        <ul class="dropdown-content">
+                            <li>
+                                <a href="https://www.me.ncu.edu.tw/portfolio-item/%E9%99%B3%E5%86%A0%E5%BB%B7/#av_section_3" target="_blank">
+                                    論文著作
+                                </a>
+                            </li>
+                            <li><a href="achievements/patents.html">專利及其他</a></li>
+                            <li><a href="achievements/tech.html">技術轉移</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- 切換至英文版首頁 -->
+                    <li>
+                        <a href="en/index.html" class="language-switch" lang="en">EN</a>
+                    </li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="home-hero"> <!-- 首頁大型主視覺 -->
+        <img src="images/LabTeam.jpg" alt="熱傳增強實驗室成員合照"> <!-- 使用圖片 LabTeam.jpg -->
+
+        <div class="home-hero-overlay"></div> <!-- 淡淡深色遮罩 -->
+
+        <div class="home-hero-content"> <!-- 合照文字 -->
+            <h2>熱傳增強實驗室</h2>
+            <p>Heat Transfer Enhancement Laboratory</p>
+            <span>National Central University</span>
+        </div>
+    </section>
+
+    <main class="container">
+        <div class="card-grid">
+
+            <div class="card">
+                <h3 class="card-title"><a href="https://www.me.ncu.edu.tw/portfolio-item/%E9%99%B3%E5%86%A0%E5%BB%B7/">陳冠廷老師</a></h3>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><a href="members.html">實驗室成員</a></h3>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><a href="news.html">最新消息</a></h3>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><a href="partners.html">合作單位</a></h3>
+            </div>
+
+            <div class="card text-only-card">
+                <h3 class="card-title">相關網站</h3>
+                <div style="display: flex; gap: 15px; margin-top: 0; padding-bottom: 10px;"> <!-- 將 margin-top:auto 設成 0，避免按鈕被推到卡片最底部 -->
+                    <a href="https://www.me.ncu.edu.tw/" target="_blank" class="btn-more" style="margin-top: 0; padding: 10px 20px;">機械系</a>
+                    <a href="https://www.ncu.edu.tw/" target="_blank" class="btn-more" style="margin-top: 0; padding: 10px 20px;">中央大學</a>
+                    <a href="https://tmrc-ncu.me.ncu.edu.tw/" target="_blank" class="btn-more" style="margin-top: 0; padding: 10px 15px; font-size: 0.9rem;">熱管理技術研究中心</a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 熱傳增強實驗室 All Rights Reserved.</p>
+    </footer>
+
+    <!-- 與英文版共用 JavaScript -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>
